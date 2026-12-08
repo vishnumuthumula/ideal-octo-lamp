@@ -1,0 +1,15 @@
+Scenario Outline in Cucumber BDD
+Scenario Outline is used to execute the same scenario multiple times with different sets of test data without duplicating the Gherkin steps.
+
+It is a way of implementing Data-Driven Testing in Cucumber BDD.
+
+Scenario Outline uses two important components:
+- Placeholders: <email>, <password> — represent dynamic test data.
+- Examples: A table containing different sets of test data.
+
+Pretty Keyword: prints the gherkin source with additional colors and stack traces for errors in the eclipse output console.
+
+DuplicateStepDefinitionException: Occurs when a single step has multiple definitions.
+AmbiguousStepDefinitionException: Occurs when a single step is implemented using different expressions(Regular / Cucumber Expressions)
+
+When Implementing F/W using CucumberBDD, excel handling(Reading data from excel) is not required as necessary data is passed using data tables
